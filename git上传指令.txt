@@ -1,0 +1,24 @@
+# ===== 日常更新 =====
+cd 'D:\工创赛'
+git status                  # 看改了什么
+git add .                   # 全部暂存
+git commit -m "说明"         # 提交
+git push                    # 推送
+
+# ===== 查看 =====
+git log --oneline -5        # 最近 5 次提交
+git diff                    # 未暂存的改动
+git remote -v               # 远程地址
+
+# ===== 撤销 =====
+git restore --staged <文件>   # 取消暂存
+git restore <文件>            # 丢弃修改（危险）
+
+# ===== 改 .gitignore 后生效 =====
+git rm -r --cached .
+git add .
+git commit -m "chore: gitignore"
+git push
+
+# ===== 网络不通时 =====
+git config --global http.proxy http://127.0.0.1:7897

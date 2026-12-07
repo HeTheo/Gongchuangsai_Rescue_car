@@ -10,6 +10,7 @@
 /runs/
 /yolo/
 /VOC_dataset/
+/训练集/
 /My First Project.v3i.yolov11/
 /My First Project.v3i.yolov11.zip
 /My First Project.v4i.yolov11/
@@ -67,5 +68,4 @@ desktop.ini
 .DS_Store
 
 # ========== 3D 模型 / 冗余打包 ==========
-/3D建模文件/
 /视觉代码/YOLO模型/7319.tar
