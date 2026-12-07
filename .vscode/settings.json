@@ -1,8 +1,0 @@
-{
-    "python.analysis.extraPaths": [
-        "C:\\Users\\何承逸\\.kendryte\\k230_canmv_stubs\\08b06f8bd39ffd10a1ec64fb6cc65eb7e7bac237"
-    ],
-    "python.analysis.stubPath": "C:\\Users\\何承逸\\.kendryte\\k230_canmv_pylance\\0eb3b353dba6f78c\\typings",
-    "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda"
-}
